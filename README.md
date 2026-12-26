@@ -18,4 +18,5 @@ Here are all my links and profiles:
 * [Telegram Channel](https://t.me/AliSafinal)
 * [YouTube Channel](https://www.youtube.com/@AliSafinal)
 * [X/Twitter](https://x.com/AliSafinal)
+* [Instagram](https://www.instagram.com/alisafinal/)
 * [Gmail](mailto:alisafinal2001@gmail.com)
